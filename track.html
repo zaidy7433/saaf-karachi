@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track | Saaf Karachi</title>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html"><span>✿</span> Saaf Karachi</a><button id="menu" aria-expanded="false" aria-label="Menu">☰</button><nav><a href="index.html">Home</a><a href="problem.html">The Problem</a><a href="guide.html">How to Clean</a><a href="sorting.html">Sorting Game</a><a href="complain.html">Complain</a><a href="track.html" class="on" aria-current="page">Track</a><a href="volunteer.html">Join Team</a><a href="donate.html">Donate</a><a href="fines.html">Litter Fines</a><a href="contact.html">Contact</a></nav></header>
+<div class="bunting"></div>
+<main>
+  <section class="hero t1">
+    <div>
+      <p class="tag">Private report tracking</p>
+      <h1>Your report dashboard</h1>
+      <p>See each report’s reference number, location, submitted details, photo and current cleanup status.</p>
+      <p>Sign in with the account used to submit a report. Only you and the admin team can view its details.</p>
+    </div>
+  </section>
+
+  <section class="track-overview" aria-label="Your complaint totals">
+    <article class="track-metric"><span id="trackTotal">—</span><p>Total reports</p></article>
+    <article class="track-metric waiting"><span id="trackWaiting">—</span><p>Waiting</p></article>
+    <article class="track-metric cleaned"><span id="trackCleaned">—</span><p>Marked cleaned</p></article>
+  </section>
+
+  <section class="panel" aria-labelledby="trackFiltersTitle">
+    <h2 id="trackFiltersTitle">Find a report</h2>
+    <div class="track-controls">
+      <div class="track-tools">
+        <label for="trackSearch">Search by reference, place or district<input id="trackSearch" type="search" placeholder="Try SK-..., Clifton or East"></label>
+        <label for="statusFilter">Filter by status<select id="statusFilter"><option value="all">All statuses</option><option value="Waiting">Waiting</option><option value="Cleaned">Marked cleaned</option></select></label>
+      </div>
+      <button class="btn" id="refreshReports" type="button">↻ Refresh reports</button>
+    </div>
+    <p id="trackUpdated" class="track-updated" role="status">Sign in to load your latest report information.</p>
+    <p id="trackSummary" class="track-summary" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="track-history" aria-labelledby="reportHistoryTitle">
+    <h2 id="reportHistoryTitle">Report history</h2>
+    <p class="track-help">Statuses are based on the saved report record. Refresh to check for changes made by the admin team.</p>
+    <div id="list" class="grid" aria-live="polite"></div>
+  </section>
+
+  <div class="pager"><a class="btn alt" href="complain.html">← Submit another report</a><a class="btn" href="volunteer.html">Join a cleanup →</a></div>
+</main>
+<div class="bunting"></div>
+<footer><h3>✿ Saaf Karachi ✿</h3><p>Keep the city of lights clean. Official SSWMB complaint helpline: <a href="tel:1128">1128</a></p><p><small>A citizens' initiative. Not a government website.</small></p></footer>
+<script src="config.js"></script><script src="app-client.js"></script><script src="script.js"></script>
+</body></html>
